@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T11:37:46.609209",
+  "generated_at": "2026-11-29T11:46:57.237970",
   "video_results": [
     {
       "url": "https://www.tiktok.com/@galcohenyt/video/7540251397405560084",
@@ -27,7 +27,7 @@
       "stored_views": 0,
       "stored_likes": 85,
       "live_views": null,
-      "live_likes": 86,
+      "live_likes": 85,
       "error": null,
       "views_diff_pct": null
     },
@@ -194,12 +194,12 @@
     {
       "url": "https://www.tiktok.com/@israel_galitsky/video/7535054778527698184",
       "platform": "tiktok",
-      "stored_views": 91100,
-      "stored_likes": 7334,
+      "stored_views": 91200,
+      "stored_likes": 7335,
       "live_views": 91200,
       "live_likes": 7335,
       "error": null,
-      "views_diff_pct": 0.10976948408342481
+      "views_diff_pct": 0.0
     },
     {
       "url": "https://www.instagram.com/reel/DMIYpdKIqNU/?igsh=Z3E4Y3pqOWY3b2oy",
@@ -224,22 +224,22 @@
     {
       "url": "https://www.tiktok.com/@michalmatzov/video/7527310366653598984?_r=1&_t=ZS-8yYyPcptRRZ",
       "platform": "tiktok",
-      "stored_views": 120400,
+      "stored_views": 120500,
       "stored_likes": 6675,
       "live_views": 120500,
-      "live_likes": 6675,
+      "live_likes": 6678,
       "error": null,
-      "views_diff_pct": 0.08305647840531562
+      "views_diff_pct": 0.0
     },
     {
       "url": "https://www.tiktok.com/@michalmatzov/video/7527310366653598984?_r=1&_t=ZS-8yYyPcptRRZ",
       "platform": "tiktok",
-      "stored_views": 120400,
+      "stored_views": 120500,
       "stored_likes": 6675,
       "live_views": 120500,
-      "live_likes": 6675,
+      "live_likes": 6678,
       "error": null,
-      "views_diff_pct": 0.08305647840531562
+      "views_diff_pct": 0.0
     },
     {
       "url": "https://www.tiktok.com/@galcohenyt/video/7522490053461806343?_r=1&_t=ZS-8xh6Rcpzek5",
@@ -777,9 +777,9 @@
       "platform": "tiktok",
       "url": "https://www.tiktok.com/@benkeysar",
       "stored_followers": 208700,
-      "live_followers": 208700,
+      "live_followers": 208600,
       "error": null,
-      "diff_pct": 0.0
+      "diff_pct": -0.04791566842357451
     },
     {
       "talent_name": "בן קיסר (Ben Keysar)",
@@ -795,18 +795,18 @@
       "platform": "youtube",
       "url": "https://www.youtube.com/@SHIB",
       "stored_followers": 292000,
-      "live_followers": 292000,
+      "live_followers": 293000,
       "error": null,
-      "diff_pct": 0.0
+      "diff_pct": 0.3424657534246575
     },
     {
       "talent_name": "מר שיבולת (שי בן בסט)",
       "platform": "tiktok",
       "url": "https://www.tiktok.com/@mrshibolet",
-      "stored_followers": 122700,
-      "live_followers": 122800,
+      "stored_followers": 122800,
+      "live_followers": 122900,
       "error": null,
-      "diff_pct": 0.08149959250203749
+      "diff_pct": 0.08143322475570033
     },
     {
       "talent_name": "מר שיבולת (שי בן בסט)",
@@ -822,9 +822,9 @@
       "platform": "youtube",
       "url": "https://www.youtube.com/channel/UCiW0DnQFoaKENY1XJMEBvBg",
       "stored_followers": 20500,
-      "live_followers": 20500,
-      "error": null,
-      "diff_pct": 0.0
+      "live_followers": null,
+      "error": "No subscriber count found",
+      "diff_pct": null
     },
     {
       "talent_name": "קורנליוס האיום (קורנליוס אביעד)",
@@ -938,10 +938,10 @@
       "talent_name": "שלומי בן עטר (המרתף)",
       "platform": "tiktok",
       "url": "https://www.tiktok.com/@hamartef",
-      "stored_followers": 65900,
-      "live_followers": 66400,
+      "stored_followers": 66400,
+      "live_followers": 66500,
       "error": null,
-      "diff_pct": 0.7587253414264037
+      "diff_pct": 0.15060240963855423
     },
     {
       "talent_name": "שלומי בן עטר (המרתף)",
@@ -983,19 +983,19 @@
       "talent_name": "עומר גולדן שואו (Golden Show)",
       "platform": "youtube",
       "url": "https://www.youtube.com/@RealGoldenShow",
-      "stored_followers": 96100,
-      "live_followers": 96400,
+      "stored_followers": 96400,
+      "live_followers": 96700,
       "error": null,
-      "diff_pct": 0.31217481789802287
+      "diff_pct": 0.3112033195020747
     },
     {
       "talent_name": "עומר גולדן שואו (Golden Show)",
       "platform": "tiktok",
       "url": "https://www.tiktok.com/@realgoldengames",
       "stored_followers": 31200,
-      "live_followers": 31200,
+      "live_followers": 31300,
       "error": null,
-      "diff_pct": 0.0
+      "diff_pct": 0.3205128205128205
     },
     {
       "talent_name": "עומר גולדן שואו (Golden Show)",
@@ -1074,9 +1074,9 @@
       "platform": "tiktok",
       "url": "https://www.tiktok.com/@teamblast",
       "stored_followers": 6252,
-      "live_followers": 6252,
+      "live_followers": 6259,
       "error": null,
-      "diff_pct": 0.0
+      "diff_pct": 0.11196417146513117
     },
     {
       "talent_name": "דניאל טימבלאסט (TeamBlast)",
@@ -1092,9 +1092,9 @@
       "platform": "youtube",
       "url": "https://youtube.com/@cinnaminaa",
       "stored_followers": 33100,
-      "live_followers": 33100,
+      "live_followers": 33200,
       "error": null,
-      "diff_pct": 0.0
+      "diff_pct": 0.3021148036253776
     },
     {
       "talent_name": "מינה (CinnaMinaa)",
@@ -1163,10 +1163,10 @@
       "talent_name": "גל כהן",
       "platform": "youtube",
       "url": "https://www.youtube.com/@GalCohenOfficial",
-      "stored_followers": 328000,
+      "stored_followers": 329000,
       "live_followers": 329000,
       "error": null,
-      "diff_pct": 0.3048780487804878
+      "diff_pct": 0.0
     },
     {
       "talent_name": "גל כהן",
@@ -1199,10 +1199,10 @@
       "talent_name": "רועי (Roee Firewolf)",
       "platform": "tiktok",
       "url": "https://www.tiktok.com/@roeefirewolf",
-      "stored_followers": 63300,
+      "stored_followers": 63200,
       "live_followers": 63200,
       "error": null,
-      "diff_pct": -0.1579778830963665
+      "diff_pct": 0.0
     },
     {
       "talent_name": "רועי (Roee Firewolf)",
@@ -1227,9 +1227,9 @@
       "platform": "tiktok",
       "url": "https://www.tiktok.com/@israel_galitsky",
       "stored_followers": 162600,
-      "live_followers": 162600,
+      "live_followers": 162700,
       "error": null,
-      "diff_pct": 0.0
+      "diff_pct": 0.06150061500615006
     },
     {
       "talent_name": "ישראל גליצקי",
