@@ -539,11 +539,11 @@
     "description": "קמפיין דיגיטלי מוצלח עבור אפליקציית Jooba - פלטפורמת מסחר לנוער",
     "category": "קמפיין דיגיטלי",
     "kpis": {
-      "views": 375800,
+      "views": 376000,
       "engagement": 16883,
       "shares": 1416,
-      "reach": 375800,
-      "impressions": 375800
+      "reach": 376000,
+      "impressions": 376000
     },
     "talents": [
       "1",
@@ -583,7 +583,7 @@
         "type": "short-form-video",
         "description": "סרטון TikTok - Jooba אפליקציית מסחר לנוער",
         "platform": "tiktok",
-        "views": 120500,
+        "views": 120600,
         "likes": 6678,
         "comments": 355,
         "saves": 1605,
@@ -595,7 +595,7 @@
         "type": "short-form-video",
         "description": "סרטון TikTok נוסף - Jooba אפליקציית מסחר לנוער",
         "platform": "tiktok",
-        "views": 120500,
+        "views": 120600,
         "likes": 6678,
         "comments": 48,
         "saves": 249,
@@ -1081,11 +1081,11 @@
     "description": "קמפיין מוצלח עבור CeraVe עם רועי פיירזולף במסיבת סוף השנה",
     "category": "קמפיין אירוע",
     "kpis": {
-      "views": 140900,
-      "engagement": 4604,
+      "views": 141000,
+      "engagement": 4603,
       "shares": 0,
-      "reach": 140900,
-      "impressions": 140900
+      "reach": 141000,
+      "impressions": 141000
     },
     "talents": [
       "3"
@@ -1101,8 +1101,8 @@
         "type": "short-form-video",
         "description": "TikTok - רועי פיירזולף מסיבת סוף שנה CeraVe",
         "platform": "tiktok",
-        "views": 140900,
-        "likes": 4383,
+        "views": 141000,
+        "likes": 4382,
         "comments": 43,
         "saves": 178,
         "talent": "3"
@@ -1419,11 +1419,11 @@
     "description": "קמפיין גיוס עובדים מוצלח עבור התעשייה האווירית - חידה שנתית עם מר שיבולת",
     "category": "קמפיין מיתוג מעסיק",
     "kpis": {
-      "views": 134623,
-      "engagement": 6488,
+      "views": 136437,
+      "engagement": 6548,
       "shares": 0,
-      "reach": 134623,
-      "impressions": 134623
+      "reach": 136437,
+      "impressions": 136437
     },
     "talents": [
       "2"
@@ -1441,8 +1441,8 @@
         "type": "short-form-video",
         "description": "YouTube Shorts - מר שיבולת קמפיין גיוס עובדים התעשייה האווירית",
         "platform": "youtube",
-        "views": 9793,
-        "likes": 348,
+        "views": 11607,
+        "likes": 408,
         "comments": 0,
         "talent": "2"
       },
