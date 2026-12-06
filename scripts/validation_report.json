@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T11:45:18.271051",
+  "generated_at": "2026-12-06T11:41:11.910397",
   "video_results": [
     {
       "url": "https://www.tiktok.com/@galcohenyt/video/7540251397405560084",
@@ -195,7 +195,7 @@
       "url": "https://www.tiktok.com/@israel_galitsky/video/7535054778527698184",
       "platform": "tiktok",
       "stored_views": 91200,
-      "stored_likes": 7335,
+      "stored_likes": 7336,
       "live_views": 91200,
       "live_likes": 7336,
       "error": null,
@@ -225,7 +225,7 @@
       "url": "https://www.tiktok.com/@michalmatzov/video/7527310366653598984?_r=1&_t=ZS-8yYyPcptRRZ",
       "platform": "tiktok",
       "stored_views": 120600,
-      "stored_likes": 6678,
+      "stored_likes": 6679,
       "live_views": 120600,
       "live_likes": 6679,
       "error": null,
@@ -235,7 +235,7 @@
       "url": "https://www.tiktok.com/@michalmatzov/video/7527310366653598984?_r=1&_t=ZS-8yYyPcptRRZ",
       "platform": "tiktok",
       "stored_views": 120600,
-      "stored_likes": 6678,
+      "stored_likes": 6679,
       "live_views": 120600,
       "live_likes": 6679,
       "error": null,
@@ -287,7 +287,7 @@
       "stored_views": 1700000,
       "stored_likes": 5125,
       "live_views": 1700000,
-      "live_likes": 5125,
+      "live_likes": 5132,
       "error": null,
       "views_diff_pct": 0.0
     },
@@ -768,9 +768,9 @@
       "platform": "youtube",
       "url": "https://www.youtube.com/@BenKeysar",
       "stored_followers": 483000,
-      "live_followers": null,
-      "error": "No subscriber count found",
-      "diff_pct": null
+      "live_followers": 483000,
+      "error": null,
+      "diff_pct": 0.0
     },
     {
       "talent_name": "בן קיסר (Ben Keysar)",
@@ -795,9 +795,9 @@
       "platform": "youtube",
       "url": "https://www.youtube.com/@SHIB",
       "stored_followers": 293000,
-      "live_followers": 293000,
-      "error": null,
-      "diff_pct": 0.0
+      "live_followers": null,
+      "error": "No subscriber count found",
+      "diff_pct": null
     },
     {
       "talent_name": "מר שיבולת (שי בן בסט)",
@@ -876,9 +876,9 @@
       "platform": "youtube",
       "url": "https://www.youtube.com/@2BOF",
       "stored_followers": 179000,
-      "live_followers": null,
-      "error": "No subscriber count found",
-      "diff_pct": null
+      "live_followers": 179000,
+      "error": null,
+      "diff_pct": 0.0
     },
     {
       "talent_name": "דוד ששון (2BOF)",
@@ -902,19 +902,19 @@
       "talent_name": "בלאקבירד (מוטי וקנין)",
       "platform": "youtube",
       "url": "https://www.youtube.com/@blackbeardplus",
-      "stored_followers": 93300,
+      "stored_followers": 93400,
       "live_followers": 93400,
       "error": null,
-      "diff_pct": 0.10718113612004287
+      "diff_pct": 0.0
     },
     {
       "talent_name": "בלאקבירד (מוטי וקנין)",
       "platform": "tiktok",
       "url": "https://www.tiktok.com/@motiblackbeard",
-      "stored_followers": 93700,
-      "live_followers": 93800,
+      "stored_followers": 93800,
+      "live_followers": 93900,
       "error": null,
-      "diff_pct": 0.10672358591248667
+      "diff_pct": 0.10660980810234541
     },
     {
       "talent_name": "בלאקבירד (מוטי וקנין)",
@@ -930,18 +930,18 @@
       "platform": "youtube",
       "url": "https://www.youtube.com/@martef",
       "stored_followers": 125000,
-      "live_followers": null,
-      "error": "No subscriber count found",
-      "diff_pct": null
+      "live_followers": 125000,
+      "error": null,
+      "diff_pct": 0.0
     },
     {
       "talent_name": "שלומי בן עטר (המרתף)",
       "platform": "tiktok",
       "url": "https://www.tiktok.com/@hamartef",
-      "stored_followers": 66800,
+      "stored_followers": 66900,
       "live_followers": 66900,
       "error": null,
-      "diff_pct": 0.14970059880239522
+      "diff_pct": 0.0
     },
     {
       "talent_name": "שלומי בן עטר (המרתף)",
@@ -957,9 +957,9 @@
       "platform": "youtube",
       "url": "https://www.youtube.com/@BarAstri",
       "stored_followers": 138000,
-      "live_followers": 138000,
-      "error": null,
-      "diff_pct": 0.0
+      "live_followers": null,
+      "error": "No subscriber count found",
+      "diff_pct": null
     },
     {
       "talent_name": "בר אסטרי (Bar Astri)",
@@ -984,18 +984,18 @@
       "platform": "youtube",
       "url": "https://www.youtube.com/@RealGoldenShow",
       "stored_followers": 97200,
-      "live_followers": null,
-      "error": "No subscriber count found",
-      "diff_pct": null
+      "live_followers": 97700,
+      "error": null,
+      "diff_pct": 0.51440329218107
     },
     {
       "talent_name": "עומר גולדן שואו (Golden Show)",
       "platform": "tiktok",
       "url": "https://www.tiktok.com/@realgoldengames",
-      "stored_followers": 31400,
-      "live_followers": 31600,
+      "stored_followers": 31600,
+      "live_followers": 31700,
       "error": null,
-      "diff_pct": 0.6369426751592357
+      "diff_pct": 0.31645569620253167
     },
     {
       "talent_name": "עומר גולדן שואו (Golden Show)",
@@ -1011,9 +1011,9 @@
       "platform": "youtube",
       "url": "https://www.youtube.com/stingerisrael",
       "stored_followers": 94400,
-      "live_followers": 94400,
-      "error": null,
-      "diff_pct": 0.0
+      "live_followers": null,
+      "error": "No subscriber count found",
+      "diff_pct": null
     },
     {
       "talent_name": "סטינגר ישראל",
@@ -1037,19 +1037,19 @@
       "talent_name": "עומר ירון",
       "platform": "youtube",
       "url": "https://youtube.com/@omer_yaron",
-      "stored_followers": 46400,
-      "live_followers": 46600,
+      "stored_followers": 46600,
+      "live_followers": 46700,
       "error": null,
-      "diff_pct": 0.43103448275862066
+      "diff_pct": 0.2145922746781116
     },
     {
       "talent_name": "עומר ירון",
       "platform": "tiktok",
       "url": "https://www.tiktok.com/@omeryaron_",
-      "stored_followers": 55700,
+      "stored_followers": 55800,
       "live_followers": 55800,
       "error": null,
-      "diff_pct": 0.17953321364452424
+      "diff_pct": 0.0
     },
     {
       "talent_name": "עומר ירון",
@@ -1065,18 +1065,18 @@
       "platform": "youtube",
       "url": "https://www.youtube.com/@TeamBlast",
       "stored_followers": 102000,
-      "live_followers": 102000,
-      "error": null,
-      "diff_pct": 0.0
+      "live_followers": null,
+      "error": "No subscriber count found",
+      "diff_pct": null
     },
     {
       "talent_name": "דניאל טימבלאסט (TeamBlast)",
       "platform": "tiktok",
       "url": "https://www.tiktok.com/@teamblast",
-      "stored_followers": 6267,
-      "live_followers": 6270,
+      "stored_followers": 6270,
+      "live_followers": 6272,
       "error": null,
-      "diff_pct": 0.04786979415988511
+      "diff_pct": 0.03189792663476874
     },
     {
       "talent_name": "דניאל טימבלאסט (TeamBlast)",
@@ -1092,9 +1092,9 @@
       "platform": "youtube",
       "url": "https://youtube.com/@cinnaminaa",
       "stored_followers": 33200,
-      "live_followers": null,
-      "error": "No subscriber count found",
-      "diff_pct": null
+      "live_followers": 33200,
+      "error": null,
+      "diff_pct": 0.0
     },
     {
       "talent_name": "מינה (CinnaMinaa)",
@@ -1110,18 +1110,18 @@
       "platform": "tiktok",
       "url": "https://www.tiktok.com/@mina_avrehanian",
       "stored_followers": 70100,
-      "live_followers": 70100,
+      "live_followers": 70000,
       "error": null,
-      "diff_pct": 0.0
+      "diff_pct": -0.14265335235378032
     },
     {
       "talent_name": "טום דוגמא (Tom Dugma)",
       "platform": "tiktok",
       "url": "https://www.tiktok.com/@tomdugma",
       "stored_followers": 21900,
-      "live_followers": 21900,
+      "live_followers": 22000,
       "error": null,
-      "diff_pct": 0.0
+      "diff_pct": 0.45662100456621
     },
     {
       "talent_name": "טום דוגמא (Tom Dugma)",
@@ -1137,9 +1137,9 @@
       "platform": "youtube",
       "url": "https://youtube.com/@michalmatzov",
       "stored_followers": 460000,
-      "live_followers": null,
-      "error": "No subscriber count found",
-      "diff_pct": null
+      "live_followers": 460000,
+      "error": null,
+      "diff_pct": 0.0
     },
     {
       "talent_name": "מיכל מצוב",
@@ -1164,9 +1164,9 @@
       "platform": "youtube",
       "url": "https://www.youtube.com/@GalCohenOfficial",
       "stored_followers": 329000,
-      "live_followers": null,
-      "error": "No subscriber count found",
-      "diff_pct": null
+      "live_followers": 329000,
+      "error": null,
+      "diff_pct": 0.0
     },
     {
       "talent_name": "גל כהן",
@@ -1191,9 +1191,9 @@
       "platform": "youtube",
       "url": "https://youtube.com/@firewolff",
       "stored_followers": 318000,
-      "live_followers": null,
-      "error": "No subscriber count found",
-      "diff_pct": null
+      "live_followers": 318000,
+      "error": null,
+      "diff_pct": 0.0
     },
     {
       "talent_name": "רועי (Roee Firewolf)",
@@ -1217,19 +1217,19 @@
       "talent_name": "ישראל גליצקי",
       "platform": "youtube",
       "url": "https://www.youtube.com/@israelgalitsky",
-      "stored_followers": 6590,
-      "live_followers": 6580,
-      "error": null,
-      "diff_pct": -0.15174506828528073
+      "stored_followers": 6580,
+      "live_followers": null,
+      "error": "No subscriber count found",
+      "diff_pct": null
     },
     {
       "talent_name": "ישראל גליצקי",
       "platform": "tiktok",
       "url": "https://www.tiktok.com/@israel_galitsky",
-      "stored_followers": 163200,
+      "stored_followers": 163300,
       "live_followers": 163300,
       "error": null,
-      "diff_pct": 0.061274509803921566
+      "diff_pct": 0.0
     },
     {
       "talent_name": "ישראל גליצקי",
