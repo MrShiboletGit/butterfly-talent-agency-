@@ -539,11 +539,11 @@
     "description": "קמפיין דיגיטלי מוצלח עבור אפליקציית Jooba - פלטפורמת מסחר לנוער",
     "category": "קמפיין דיגיטלי",
     "kpis": {
-      "views": 376200,
-      "engagement": 16893,
+      "views": 376400,
+      "engagement": 16891,
       "shares": 1416,
-      "reach": 376200,
-      "impressions": 376200
+      "reach": 376400,
+      "impressions": 376400
     },
     "talents": [
       "1",
@@ -583,8 +583,8 @@
         "type": "short-form-video",
         "description": "סרטון TikTok - Jooba אפליקציית מסחר לנוער",
         "platform": "tiktok",
-        "views": 120700,
-        "likes": 6683,
+        "views": 120800,
+        "likes": 6682,
         "comments": 355,
         "saves": 1605,
         "shares": 798,
@@ -595,8 +595,8 @@
         "type": "short-form-video",
         "description": "סרטון TikTok נוסף - Jooba אפליקציית מסחר לנוער",
         "platform": "tiktok",
-        "views": 120700,
-        "likes": 6683,
+        "views": 120800,
+        "likes": 6682,
         "comments": 48,
         "saves": 249,
         "shares": 84,
@@ -1279,7 +1279,7 @@
     "category": "קמפיין ציבורי",
     "kpis": {
       "views": 170514,
-      "engagement": 8144,
+      "engagement": 8145,
       "shares": 591,
       "reach": 170514,
       "impressions": 170514
@@ -1300,7 +1300,7 @@
         "description": "TikTok - מיכל מצוב משרד התחבורה",
         "platform": "tiktok",
         "views": 74500,
-        "likes": 5807,
+        "likes": 5808,
         "comments": 296,
         "shares": 591,
         "talent": "1"
