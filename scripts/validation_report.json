@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T17:59:22.705920",
+  "generated_at": "2026-12-13T17:18:12.542515",
   "video_results": [
     {
       "url": "https://www.tiktok.com/@galcohenyt/video/7540251397405560084",
@@ -197,7 +197,7 @@
       "stored_views": 91200,
       "stored_likes": 7339,
       "live_views": 91200,
-      "live_likes": 7339,
+      "live_likes": 7340,
       "error": null,
       "views_diff_pct": 0.0
     },
@@ -567,7 +567,7 @@
       "stored_views": 24500,
       "stored_likes": 903,
       "live_views": null,
-      "live_likes": 899,
+      "live_likes": 898,
       "error": null,
       "views_diff_pct": null
     },
@@ -768,9 +768,9 @@
       "platform": "youtube",
       "url": "https://www.youtube.com/@BenKeysar",
       "stored_followers": 483000,
-      "live_followers": 483000,
-      "error": null,
-      "diff_pct": 0.0
+      "live_followers": null,
+      "error": "No subscriber count found",
+      "diff_pct": null
     },
     {
       "talent_name": "בן קיסר (Ben Keysar)",
@@ -822,9 +822,9 @@
       "platform": "youtube",
       "url": "https://www.youtube.com/channel/UCiW0DnQFoaKENY1XJMEBvBg",
       "stored_followers": 20600,
-      "live_followers": 20600,
-      "error": null,
-      "diff_pct": 0.0
+      "live_followers": null,
+      "error": "No subscriber count found",
+      "diff_pct": null
     },
     {
       "talent_name": "קורנליוס האיום (קורנליוס אביעד)",
@@ -849,9 +849,9 @@
       "platform": "youtube",
       "url": "https://www.youtube.com/rainbowqueen",
       "stored_followers": 209000,
-      "live_followers": 209000,
-      "error": null,
-      "diff_pct": 0.0
+      "live_followers": null,
+      "error": "No subscriber count found",
+      "diff_pct": null
     },
     {
       "talent_name": "מיטל ריינבו קווין",
@@ -876,9 +876,9 @@
       "platform": "youtube",
       "url": "https://www.youtube.com/@2BOF",
       "stored_followers": 179000,
-      "live_followers": null,
-      "error": "No subscriber count found",
-      "diff_pct": null
+      "live_followers": 179000,
+      "error": null,
+      "diff_pct": 0.0
     },
     {
       "talent_name": "דוד ששון (2BOF)",
@@ -930,9 +930,9 @@
       "platform": "youtube",
       "url": "https://www.youtube.com/@martef",
       "stored_followers": 125000,
-      "live_followers": 125000,
-      "error": null,
-      "diff_pct": 0.0
+      "live_followers": null,
+      "error": "No subscriber count found",
+      "diff_pct": null
     },
     {
       "talent_name": "שלומי בן עטר (המרתף)",
@@ -1073,10 +1073,10 @@
       "talent_name": "דניאל טימבלאסט (TeamBlast)",
       "platform": "tiktok",
       "url": "https://www.tiktok.com/@teamblast",
-      "stored_followers": 6270,
-      "live_followers": 6272,
+      "stored_followers": 6272,
+      "live_followers": 6276,
       "error": null,
-      "diff_pct": 0.03189792663476874
+      "diff_pct": 0.06377551020408163
     },
     {
       "talent_name": "דניאל טימבלאסט (TeamBlast)",
@@ -1092,9 +1092,9 @@
       "platform": "youtube",
       "url": "https://youtube.com/@cinnaminaa",
       "stored_followers": 33200,
-      "live_followers": 33200,
-      "error": null,
-      "diff_pct": 0.0
+      "live_followers": null,
+      "error": "No subscriber count found",
+      "diff_pct": null
     },
     {
       "talent_name": "מינה (CinnaMinaa)",
@@ -1119,9 +1119,9 @@
       "platform": "tiktok",
       "url": "https://www.tiktok.com/@tomdugma",
       "stored_followers": 23100,
-      "live_followers": 23100,
+      "live_followers": 23200,
       "error": null,
-      "diff_pct": 0.0
+      "diff_pct": 0.4329004329004329
     },
     {
       "talent_name": "טום דוגמא (Tom Dugma)",
