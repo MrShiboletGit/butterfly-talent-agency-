@@ -539,11 +539,11 @@
     "description": "קמפיין דיגיטלי מוצלח עבור אפליקציית Jooba - פלטפורמת מסחר לנוער",
     "category": "קמפיין דיגיטלי",
     "kpis": {
-      "views": 376400,
+      "views": 376600,
       "engagement": 16891,
       "shares": 1416,
-      "reach": 376400,
-      "impressions": 376400
+      "reach": 376600,
+      "impressions": 376600
     },
     "talents": [
       "1",
@@ -583,7 +583,7 @@
         "type": "short-form-video",
         "description": "סרטון TikTok - Jooba אפליקציית מסחר לנוער",
         "platform": "tiktok",
-        "views": 120800,
+        "views": 120900,
         "likes": 6682,
         "comments": 355,
         "saves": 1605,
@@ -595,7 +595,7 @@
         "type": "short-form-video",
         "description": "סרטון TikTok נוסף - Jooba אפליקציית מסחר לנוער",
         "platform": "tiktok",
-        "views": 120800,
+        "views": 120900,
         "likes": 6682,
         "comments": 48,
         "saves": 249,
@@ -1082,7 +1082,7 @@
     "category": "קמפיין אירוע",
     "kpis": {
       "views": 141000,
-      "engagement": 4602,
+      "engagement": 4601,
       "shares": 0,
       "reach": 141000,
       "impressions": 141000
@@ -1102,7 +1102,7 @@
         "description": "TikTok - רועי פיירזולף מסיבת סוף שנה CeraVe",
         "platform": "tiktok",
         "views": 141000,
-        "likes": 4381,
+        "likes": 4380,
         "comments": 43,
         "saves": 178,
         "talent": "3"
