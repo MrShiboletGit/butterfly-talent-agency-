@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T23:02:45.969446",
+  "generated_at": "2026-12-16T14:13:16.740837",
   "video_results": [
     {
       "url": "https://www.tiktok.com/@galcohenyt/video/7540251397405560084",
@@ -18,7 +18,7 @@
       "stored_likes": 5826,
       "live_views": null,
       "live_likes": null,
-      "error": "ERROR: [youtube] u6Xa60YcCTE: Failed to extract an",
+      "error": "ERROR: [youtube] u6Xa60YcCTE: This content isn’t a",
       "views_diff_pct": null
     },
     {
@@ -38,7 +38,7 @@
       "stored_likes": 4825,
       "live_views": null,
       "live_likes": null,
-      "error": "ERROR: [youtube] xGd0d4OEmVQ: Failed to extract an",
+      "error": "ERROR: [youtube] xGd0d4OEmVQ: This content isn’t a",
       "views_diff_pct": null
     },
     {
@@ -48,7 +48,7 @@
       "stored_likes": 5374,
       "live_views": null,
       "live_likes": null,
-      "error": "ERROR: [youtube] 45CVAns8rXc: Failed to extract an",
+      "error": "ERROR: [youtube] 45CVAns8rXc: This content isn’t a",
       "views_diff_pct": null
     },
     {
@@ -58,7 +58,7 @@
       "stored_likes": 11472,
       "live_views": null,
       "live_likes": null,
-      "error": "ERROR: [youtube] f0vXHfwAFeU: Failed to extract an",
+      "error": "ERROR: [youtube] f0vXHfwAFeU: This content isn’t a",
       "views_diff_pct": null
     },
     {
@@ -78,7 +78,7 @@
       "stored_likes": 3343,
       "live_views": null,
       "live_likes": null,
-      "error": "ERROR: [youtube] ybvEg-PC9NI: Failed to extract an",
+      "error": "ERROR: [youtube] ybvEg-PC9NI: This content isn’t a",
       "views_diff_pct": null
     },
     {
@@ -98,7 +98,7 @@
       "stored_likes": 2222,
       "live_views": null,
       "live_likes": null,
-      "error": "ERROR: [youtube] N9-B7dB6bnY: Failed to extract an",
+      "error": "ERROR: [youtube] N9-B7dB6bnY: This content isn’t a",
       "views_diff_pct": null
     },
     {
@@ -128,7 +128,7 @@
       "stored_likes": 1061,
       "live_views": null,
       "live_likes": null,
-      "error": "ERROR: [youtube] BUt5r_AOBbs: Failed to extract an",
+      "error": "ERROR: [youtube] BUt5r_AOBbs: This content isn’t a",
       "views_diff_pct": null
     },
     {
@@ -168,7 +168,7 @@
       "stored_likes": 2883,
       "live_views": null,
       "live_likes": null,
-      "error": "ERROR: [youtube] swFJDavOBHE: Failed to extract an",
+      "error": "ERROR: [youtube] swFJDavOBHE: This content isn’t a",
       "views_diff_pct": null
     },
     {
@@ -194,12 +194,12 @@
     {
       "url": "https://www.tiktok.com/@israel_galitsky/video/7535054778527698184",
       "platform": "tiktok",
-      "stored_views": 91200,
+      "stored_views": 91300,
       "stored_likes": 7340,
       "live_views": 91300,
       "live_likes": 7340,
       "error": null,
-      "views_diff_pct": 0.10964912280701754
+      "views_diff_pct": 0.0
     },
     {
       "url": "https://www.instagram.com/reel/DMIYpdKIqNU/?igsh=Z3E4Y3pqOWY3b2oy",
@@ -225,9 +225,9 @@
       "url": "https://www.tiktok.com/@michalmatzov/video/7527310366653598984?_r=1&_t=ZS-8yYyPcptRRZ",
       "platform": "tiktok",
       "stored_views": 120900,
-      "stored_likes": 6682,
+      "stored_likes": 6683,
       "live_views": 120900,
-      "live_likes": 6683,
+      "live_likes": 6685,
       "error": null,
       "views_diff_pct": 0.0
     },
@@ -235,9 +235,9 @@
       "url": "https://www.tiktok.com/@michalmatzov/video/7527310366653598984?_r=1&_t=ZS-8yYyPcptRRZ",
       "platform": "tiktok",
       "stored_views": 120900,
-      "stored_likes": 6682,
+      "stored_likes": 6683,
       "live_views": 120900,
-      "live_likes": 6683,
+      "live_likes": 6685,
       "error": null,
       "views_diff_pct": 0.0
     },
@@ -258,7 +258,7 @@
       "stored_likes": 3520,
       "live_views": null,
       "live_likes": null,
-      "error": "ERROR: [youtube] kt15a9wrQgs: Failed to extract an",
+      "error": "ERROR: [youtube] kt15a9wrQgs: This content isn’t a",
       "views_diff_pct": null
     },
     {
@@ -278,7 +278,7 @@
       "stored_likes": 1258,
       "live_views": null,
       "live_likes": null,
-      "error": "ERROR: [youtube] cjgzTFNLkmM: Video unavailable. T",
+      "error": "ERROR: [youtube] cjgzTFNLkmM: This content isn’t a",
       "views_diff_pct": null
     },
     {
@@ -328,7 +328,7 @@
       "stored_likes": 145,
       "live_views": null,
       "live_likes": null,
-      "error": "ERROR: [youtube] XH7fXvXISLE: Failed to extract an",
+      "error": "ERROR: [youtube] XH7fXvXISLE: This content isn’t a",
       "views_diff_pct": null
     },
     {
@@ -348,7 +348,7 @@
       "stored_likes": 984,
       "live_views": null,
       "live_likes": null,
-      "error": "ERROR: [youtube] TY7ridcwMdo: Failed to extract an",
+      "error": "ERROR: [youtube] TY7ridcwMdo: This content isn’t a",
       "views_diff_pct": null
     },
     {
@@ -388,7 +388,7 @@
       "stored_likes": 920,
       "live_views": null,
       "live_likes": null,
-      "error": "ERROR: [youtube] _yF5ICZjBPg: Failed to extract an",
+      "error": "ERROR: [youtube] _yF5ICZjBPg: This content isn’t a",
       "views_diff_pct": null
     },
     {
@@ -408,7 +408,7 @@
       "stored_likes": 700,
       "live_views": null,
       "live_likes": null,
-      "error": "ERROR: [youtube] dUvnNVdvg7w: Failed to extract an",
+      "error": "ERROR: [youtube] dUvnNVdvg7w: This content isn’t a",
       "views_diff_pct": null
     },
     {
@@ -418,7 +418,7 @@
       "stored_likes": 420,
       "live_views": null,
       "live_likes": null,
-      "error": "ERROR: [youtube] HFnQ-j1rUZw: Failed to extract an",
+      "error": "ERROR: [youtube] HFnQ-j1rUZw: This content isn’t a",
       "views_diff_pct": null
     },
     {
@@ -438,7 +438,7 @@
       "stored_likes": 10284,
       "live_views": null,
       "live_likes": null,
-      "error": "ERROR: [youtube] Em0PnE3HG6c: Failed to extract an",
+      "error": "ERROR: [youtube] Em0PnE3HG6c: This content isn’t a",
       "views_diff_pct": null
     },
     {
@@ -468,7 +468,7 @@
       "stored_likes": 2810,
       "live_views": null,
       "live_likes": null,
-      "error": "ERROR: [youtube] nBK3eqK89Kg: Failed to extract an",
+      "error": "ERROR: [youtube] nBK3eqK89Kg: This content isn’t a",
       "views_diff_pct": null
     },
     {
@@ -478,7 +478,7 @@
       "stored_likes": 5800,
       "live_views": null,
       "live_likes": null,
-      "error": "ERROR: [youtube] jujff6fK4Os: Failed to extract an",
+      "error": "ERROR: [youtube] jujff6fK4Os: This content isn’t a",
       "views_diff_pct": null
     },
     {
@@ -498,7 +498,7 @@
       "stored_likes": 2246,
       "live_views": null,
       "live_likes": null,
-      "error": "ERROR: [youtube] -D1UatO_0zU: Failed to extract an",
+      "error": "ERROR: [youtube] -D1UatO_0zU: This content isn’t a",
       "views_diff_pct": null
     },
     {
@@ -518,7 +518,7 @@
       "stored_likes": 3801,
       "live_views": null,
       "live_likes": null,
-      "error": "ERROR: [youtube] i_KhWgAaC-c: Failed to extract an",
+      "error": "ERROR: [youtube] i_KhWgAaC-c: This content isn’t a",
       "views_diff_pct": null
     },
     {
@@ -548,7 +548,7 @@
       "stored_likes": 2049,
       "live_views": null,
       "live_likes": null,
-      "error": "ERROR: [youtube] 62GdFl6wzL4: Failed to extract an",
+      "error": "ERROR: [youtube] 62GdFl6wzL4: This content isn’t a",
       "views_diff_pct": null
     },
     {
@@ -567,7 +567,7 @@
       "stored_views": 24500,
       "stored_likes": 903,
       "live_views": null,
-      "live_likes": 896,
+      "live_likes": 895,
       "error": null,
       "views_diff_pct": null
     },
@@ -578,7 +578,7 @@
       "stored_likes": 7205,
       "live_views": null,
       "live_likes": null,
-      "error": "ERROR: [youtube] HS1cBE_fBh8: Failed to extract an",
+      "error": "ERROR: [youtube] HS1cBE_fBh8: This content isn’t a",
       "views_diff_pct": null
     },
     {
@@ -608,7 +608,7 @@
       "stored_likes": 2872,
       "live_views": null,
       "live_likes": null,
-      "error": "ERROR: [youtube] 7r6qDxN9Y8A: Failed to extract an",
+      "error": "ERROR: [youtube] 7r6qDxN9Y8A: This content isn’t a",
       "views_diff_pct": null
     },
     {
@@ -628,7 +628,7 @@
       "stored_likes": 2099,
       "live_views": null,
       "live_likes": null,
-      "error": "ERROR: [youtube] IhgJRvtXDTU: Failed to extract an",
+      "error": "ERROR: [youtube] IhgJRvtXDTU: This content isn’t a",
       "views_diff_pct": null
     },
     {
@@ -648,7 +648,7 @@
       "stored_likes": 1946,
       "live_views": null,
       "live_likes": null,
-      "error": "ERROR: [youtube] oGXhioFYkwY: Failed to extract an",
+      "error": "ERROR: [youtube] oGXhioFYkwY: This content isn’t a",
       "views_diff_pct": null
     },
     {
@@ -688,7 +688,7 @@
       "stored_likes": 1548,
       "live_views": null,
       "live_likes": null,
-      "error": "ERROR: [youtube] liPJHGJQcr8: Failed to extract an",
+      "error": "ERROR: [youtube] liPJHGJQcr8: This content isn’t a",
       "views_diff_pct": null
     },
     {
@@ -698,7 +698,7 @@
       "stored_likes": 1104,
       "live_views": null,
       "live_likes": null,
-      "error": "ERROR: [youtube] tJLia9nXTow: Failed to extract an",
+      "error": "ERROR: [youtube] tJLia9nXTow: This content isn’t a",
       "views_diff_pct": null
     },
     {
@@ -708,7 +708,7 @@
       "stored_likes": 1035,
       "live_views": null,
       "live_likes": null,
-      "error": "ERROR: [youtube] 0qjJSuIfY0k: Failed to extract an",
+      "error": "ERROR: [youtube] 0qjJSuIfY0k: This content isn’t a",
       "views_diff_pct": null
     },
     {
@@ -718,7 +718,7 @@
       "stored_likes": 408,
       "live_views": null,
       "live_likes": null,
-      "error": "ERROR: [youtube] VmOybuHco3E: Failed to extract an",
+      "error": "ERROR: [youtube] VmOybuHco3E: This content isn’t a",
       "views_diff_pct": null
     },
     {
@@ -728,7 +728,7 @@
       "stored_likes": 333,
       "live_views": null,
       "live_likes": null,
-      "error": "ERROR: [youtube] -ISdRHjdDz8: Failed to extract an",
+      "error": "ERROR: [youtube] -ISdRHjdDz8: This content isn’t a",
       "views_diff_pct": null
     },
     {
@@ -768,18 +768,18 @@
       "platform": "youtube",
       "url": "https://www.youtube.com/@BenKeysar",
       "stored_followers": 483000,
-      "live_followers": null,
-      "error": "No subscriber count found",
-      "diff_pct": null
+      "live_followers": 483000,
+      "error": null,
+      "diff_pct": 0.0
     },
     {
       "talent_name": "בן קיסר (Ben Keysar)",
       "platform": "tiktok",
       "url": "https://www.tiktok.com/@benkeysar",
       "stored_followers": 208600,
-      "live_followers": 208600,
+      "live_followers": 208500,
       "error": null,
-      "diff_pct": 0.0
+      "diff_pct": -0.047938638542665384
     },
     {
       "talent_name": "בן קיסר (Ben Keysar)",
@@ -794,10 +794,10 @@
       "talent_name": "מר שיבולת (שי בן בסט)",
       "platform": "youtube",
       "url": "https://www.youtube.com/@SHIB",
-      "stored_followers": 293000,
+      "stored_followers": 294000,
       "live_followers": 294000,
       "error": null,
-      "diff_pct": 0.3412969283276451
+      "diff_pct": 0.0
     },
     {
       "talent_name": "מר שיבולת (שי בן בסט)",
@@ -822,9 +822,9 @@
       "platform": "youtube",
       "url": "https://www.youtube.com/channel/UCiW0DnQFoaKENY1XJMEBvBg",
       "stored_followers": 20600,
-      "live_followers": null,
-      "error": "No subscriber count found",
-      "diff_pct": null
+      "live_followers": 20600,
+      "error": null,
+      "diff_pct": 0.0
     },
     {
       "talent_name": "קורנליוס האיום (קורנליוס אביעד)",
@@ -876,9 +876,9 @@
       "platform": "youtube",
       "url": "https://www.youtube.com/@2BOF",
       "stored_followers": 179000,
-      "live_followers": 179000,
-      "error": null,
-      "diff_pct": 0.0
+      "live_followers": null,
+      "error": "No subscriber count found",
+      "diff_pct": null
     },
     {
       "talent_name": "דוד ששון (2BOF)",
@@ -903,18 +903,18 @@
       "platform": "youtube",
       "url": "https://www.youtube.com/@blackbeardplus",
       "stored_followers": 93700,
-      "live_followers": null,
-      "error": "No subscriber count found",
-      "diff_pct": null
+      "live_followers": 93800,
+      "error": null,
+      "diff_pct": 0.10672358591248667
     },
     {
       "talent_name": "בלאקבירד (מוטי וקנין)",
       "platform": "tiktok",
       "url": "https://www.tiktok.com/@motiblackbeard",
-      "stored_followers": 94100,
-      "live_followers": 94300,
+      "stored_followers": 94300,
+      "live_followers": 94600,
       "error": null,
-      "diff_pct": 0.21253985122210414
+      "diff_pct": 0.3181336161187699
     },
     {
       "talent_name": "בלאקבירד (מוטי וקנין)",
@@ -938,10 +938,10 @@
       "talent_name": "שלומי בן עטר (המרתף)",
       "platform": "tiktok",
       "url": "https://www.tiktok.com/@hamartef",
-      "stored_followers": 66900,
+      "stored_followers": 67000,
       "live_followers": 67000,
       "error": null,
-      "diff_pct": 0.14947683109118087
+      "diff_pct": 0.0
     },
     {
       "talent_name": "שלומי בן עטר (המרתף)",
@@ -965,10 +965,10 @@
       "talent_name": "בר אסטרי (Bar Astri)",
       "platform": "tiktok",
       "url": "https://www.tiktok.com/@barastri",
-      "stored_followers": 36900,
+      "stored_followers": 37000,
       "live_followers": 37000,
       "error": null,
-      "diff_pct": 0.27100271002710025
+      "diff_pct": 0.0
     },
     {
       "talent_name": "בר אסטרי (Bar Astri)",
@@ -984,9 +984,9 @@
       "platform": "youtube",
       "url": "https://www.youtube.com/@RealGoldenShow",
       "stored_followers": 98600,
-      "live_followers": 98600,
+      "live_followers": 98700,
       "error": null,
-      "diff_pct": 0.0
+      "diff_pct": 0.10141987829614604
     },
     {
       "talent_name": "עומר גולדן שואו (Golden Show)",
@@ -1011,9 +1011,9 @@
       "platform": "youtube",
       "url": "https://www.youtube.com/stingerisrael",
       "stored_followers": 94300,
-      "live_followers": 94300,
-      "error": null,
-      "diff_pct": 0.0
+      "live_followers": null,
+      "error": "No subscriber count found",
+      "diff_pct": null
     },
     {
       "talent_name": "סטינגר ישראל",
@@ -1065,18 +1065,18 @@
       "platform": "youtube",
       "url": "https://www.youtube.com/@TeamBlast",
       "stored_followers": 102000,
-      "live_followers": 102000,
-      "error": null,
-      "diff_pct": 0.0
+      "live_followers": null,
+      "error": "No subscriber count found",
+      "diff_pct": null
     },
     {
       "talent_name": "דניאל טימבלאסט (TeamBlast)",
       "platform": "tiktok",
       "url": "https://www.tiktok.com/@teamblast",
-      "stored_followers": 6268,
-      "live_followers": 6310,
+      "stored_followers": 6310,
+      "live_followers": 6315,
       "error": null,
-      "diff_pct": 0.6700701978302489
+      "diff_pct": 0.07923930269413629
     },
     {
       "talent_name": "דניאל טימבלאסט (TeamBlast)",
@@ -1092,9 +1092,9 @@
       "platform": "youtube",
       "url": "https://youtube.com/@cinnaminaa",
       "stored_followers": 33200,
-      "live_followers": null,
-      "error": "No subscriber count found",
-      "diff_pct": null
+      "live_followers": 33200,
+      "error": null,
+      "diff_pct": 0.0
     },
     {
       "talent_name": "מינה (CinnaMinaa)",
@@ -1118,10 +1118,10 @@
       "talent_name": "טום דוגמא (Tom Dugma)",
       "platform": "tiktok",
       "url": "https://www.tiktok.com/@tomdugma",
-      "stored_followers": 23300,
+      "stored_followers": 23600,
       "live_followers": 23600,
       "error": null,
-      "diff_pct": 1.2875536480686696
+      "diff_pct": 0.0
     },
     {
       "talent_name": "טום דוגמא (Tom Dugma)",
@@ -1145,10 +1145,10 @@
       "talent_name": "מיכל מצוב",
       "platform": "tiktok",
       "url": "https://www.tiktok.com/@michalmatzov",
-      "stored_followers": 369800,
+      "stored_followers": 369900,
       "live_followers": 369900,
       "error": null,
-      "diff_pct": 0.027041644131963225
+      "diff_pct": 0.0
     },
     {
       "talent_name": "מיכל מצוב",
@@ -1218,9 +1218,9 @@
       "platform": "youtube",
       "url": "https://www.youtube.com/@israelgalitsky",
       "stored_followers": 6580,
-      "live_followers": 6580,
-      "error": null,
-      "diff_pct": 0.0
+      "live_followers": null,
+      "error": "No subscriber count found",
+      "diff_pct": null
     },
     {
       "talent_name": "ישראל גליצקי",
