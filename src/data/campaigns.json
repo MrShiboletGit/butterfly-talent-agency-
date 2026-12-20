@@ -539,11 +539,11 @@
     "description": "קמפיין דיגיטלי מוצלח עבור אפליקציית Jooba - פלטפורמת מסחר לנוער",
     "category": "קמפיין דיגיטלי",
     "kpis": {
-      "views": 376600,
-      "engagement": 16899,
+      "views": 376800,
+      "engagement": 16907,
       "shares": 1416,
-      "reach": 376600,
-      "impressions": 376600
+      "reach": 376800,
+      "impressions": 376800
     },
     "talents": [
       "1",
@@ -583,8 +583,8 @@
         "type": "short-form-video",
         "description": "סרטון TikTok - Jooba אפליקציית מסחר לנוער",
         "platform": "tiktok",
-        "views": 120900,
-        "likes": 6686,
+        "views": 121000,
+        "likes": 6690,
         "comments": 355,
         "saves": 1605,
         "shares": 798,
@@ -595,8 +595,8 @@
         "type": "short-form-video",
         "description": "סרטון TikTok נוסף - Jooba אפליקציית מסחר לנוער",
         "platform": "tiktok",
-        "views": 120900,
-        "likes": 6686,
+        "views": 121000,
+        "likes": 6690,
         "comments": 48,
         "saves": 249,
         "shares": 84,
