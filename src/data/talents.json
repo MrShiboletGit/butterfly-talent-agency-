@@ -447,7 +447,10 @@
       "tiktok": 131700,
       "instagram": 26400
     },
-    "audience": {},
+    "audience": {
+      "age": "14-32",
+      "gender": "50% נשים, 50% גברים"
+    },
     "socialMedia": {
       "tiktok": "https://www.tiktok.com/@tamar_dobrin",
       "instagram": "https://www.instagram.com/tamardobrin"
