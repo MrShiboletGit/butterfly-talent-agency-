@@ -437,6 +437,31 @@
     "main": true
   },
   {
+    "id": "20",
+    "name": "תמר דוברין (Tamar Dobrin)",
+    "category": "טכנולוגיה ובינה מלאכותית",
+    "bio": "מהנדסת AI, מפתחת תוכנה, מרצה ויוצרת תוכן בעולמות הטכנולוגיה, החדשנות והבינה המלאכותית. תמר משלבת ידע טכנולוגי מעמיק עם יכולת יוצאת דופן להנגיש נושאים מורכבים בצורה פשוטה, מעניינת ובגובה העיניים. באמצעות התוכן שלה היא חושפת את הקהל לחידושים הטכנולוגיים האחרונים, לכלי AI ולמגמות שמעצבות את העתיד, ומדגימה כיצד ניתן לשלב אותם בחיי היום־יום ובעולם המקצועי. תמר מביאה ערך ייחודי למותגים המעוניינים לחבר בין טכנולוגיה, חדשנות וקהל רחב באמצעות תוכן איכותי, מקצועי ואותנטי.",
+    "imageUrl": "/talents/photos/tamardobrin.jpg",
+    "totalFollowers": 158100,
+    "platformFollowers": {
+      "tiktok": 131700,
+      "instagram": 26400
+    },
+    "audience": {},
+    "socialMedia": {
+      "tiktok": "https://www.tiktok.com/@tamar_dobrin",
+      "instagram": "https://www.instagram.com/tamardobrin"
+    },
+    "previousCollaborations": [],
+    "strengths": [
+      "#AI",
+      "#TECHNOLOGY",
+      "#INNOVATION",
+      "#EDUCATION"
+    ],
+    "main": true
+  },
+  {
     "id": "1",
     "name": "מיכל מצוב",
     "category": "חינוך ולייף סטייל ",
