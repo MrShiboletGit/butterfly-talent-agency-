@@ -145,11 +145,11 @@
     "description": "קמפיין שנתי מוצלח עבור סמסונג ברבעון השלישי של 2025",
     "category": "קמפיין שנתי",
     "kpis": {
-      "views": 520539,
+      "views": 520639,
       "engagement": 17590,
       "shares": 0,
-      "reach": 520539,
-      "impressions": 520539
+      "reach": 520639,
+      "impressions": 520639
     },
     "talents": [
       "4",
@@ -177,7 +177,7 @@
         "type": "short-form-video",
         "description": "TikTok - גל כהן קמפיין סמסונג Q3",
         "platform": "tiktok",
-        "views": 36000,
+        "views": 36100,
         "likes": 2026,
         "comments": 50,
         "saves": 97,
@@ -1082,7 +1082,7 @@
     "category": "קמפיין אירוע",
     "kpis": {
       "views": 141000,
-      "engagement": 4601,
+      "engagement": 4600,
       "shares": 0,
       "reach": 141000,
       "impressions": 141000
@@ -1102,7 +1102,7 @@
         "description": "TikTok - רועי פיירזולף מסיבת סוף שנה CeraVe",
         "platform": "tiktok",
         "views": 141000,
-        "likes": 4380,
+        "likes": 4379,
         "comments": 43,
         "saves": 178,
         "talent": "3"
