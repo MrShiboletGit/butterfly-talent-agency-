@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T10:21:56.231840",
+  "generated_at": "2026-12-22T10:05:51.939270",
   "video_results": [
     {
       "url": "https://www.tiktok.com/@galcohenyt/video/7540251397405560084",
@@ -64,12 +64,12 @@
     {
       "url": "https://www.tiktok.com/@galcohenyt/video/7537255610304466194",
       "platform": "tiktok",
-      "stored_views": 36000,
+      "stored_views": 36100,
       "stored_likes": 2026,
       "live_views": 36100,
       "live_likes": 2026,
       "error": null,
-      "views_diff_pct": 0.2777777777777778
+      "views_diff_pct": 0.0
     },
     {
       "url": "https://www.youtube.com/shorts/ybvEg-PC9NI",
@@ -535,7 +535,7 @@
       "url": "https://www.tiktok.com/@roeefirewolf/video/7545880178501618962",
       "platform": "tiktok",
       "stored_views": 141000,
-      "stored_likes": 4380,
+      "stored_likes": 4379,
       "live_views": 141000,
       "live_likes": 4379,
       "error": null,
@@ -567,7 +567,7 @@
       "stored_views": 24500,
       "stored_likes": 903,
       "live_views": null,
-      "live_likes": 895,
+      "live_likes": 894,
       "error": null,
       "views_diff_pct": null
     },
@@ -804,9 +804,9 @@
       "platform": "tiktok",
       "url": "https://www.tiktok.com/@mrshibolet",
       "stored_followers": 123300,
-      "live_followers": 123300,
+      "live_followers": 123400,
       "error": null,
-      "diff_pct": 0.0
+      "diff_pct": 0.08110300081103002
     },
     {
       "talent_name": "מר שיבולת (שי בן בסט)",
@@ -911,10 +911,10 @@
       "talent_name": "בלאקבירד (מוטי וקנין)",
       "platform": "tiktok",
       "url": "https://www.tiktok.com/@motiblackbeard",
-      "stored_followers": 95300,
-      "live_followers": 95600,
+      "stored_followers": 95600,
+      "live_followers": 96000,
       "error": null,
-      "diff_pct": 0.3147953830010493
+      "diff_pct": 0.41841004184100417
     },
     {
       "talent_name": "בלאקבירד (מוטי וקנין)",
@@ -992,10 +992,10 @@
       "talent_name": "עומר גולדן שואו (Golden Show)",
       "platform": "tiktok",
       "url": "https://www.tiktok.com/@realgoldengames",
-      "stored_followers": 32000,
+      "stored_followers": 32100,
       "live_followers": 32100,
       "error": null,
-      "diff_pct": 0.3125
+      "diff_pct": 0.0
     },
     {
       "talent_name": "עומר גולדן שואו (Golden Show)",
@@ -1073,10 +1073,10 @@
       "talent_name": "דניאל טימבלאסט (TeamBlast)",
       "platform": "tiktok",
       "url": "https://www.tiktok.com/@teamblast",
-      "stored_followers": 6402,
-      "live_followers": 6407,
+      "stored_followers": 6407,
+      "live_followers": 6410,
       "error": null,
-      "diff_pct": 0.0781005935645111
+      "diff_pct": 0.046823786483533636
     },
     {
       "talent_name": "דניאל טימבלאסט (TeamBlast)",
@@ -1118,10 +1118,10 @@
       "talent_name": "טום דוגמא (Tom Dugma)",
       "platform": "tiktok",
       "url": "https://www.tiktok.com/@tomdugma",
-      "stored_followers": 23900,
-      "live_followers": 24000,
+      "stored_followers": 24000,
+      "live_followers": 24200,
       "error": null,
-      "diff_pct": 0.41841004184100417
+      "diff_pct": 0.8333333333333334
     },
     {
       "talent_name": "טום דוגמא (Tom Dugma)",
@@ -1136,10 +1136,10 @@
       "talent_name": "תמר דוברין (Tamar Dobrin)",
       "platform": "tiktok",
       "url": "https://www.tiktok.com/@tamar_dobrin",
-      "stored_followers": 131700,
+      "stored_followers": 131800,
       "live_followers": 131800,
       "error": null,
-      "diff_pct": 0.07593014426727411
+      "diff_pct": 0.0
     },
     {
       "talent_name": "תמר דוברין (Tamar Dobrin)",
