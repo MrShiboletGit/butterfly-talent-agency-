@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T09:52:06.406999",
+  "generated_at": "2026-12-24T10:07:55.318659",
   "video_results": [
     {
       "url": "https://www.tiktok.com/@galcohenyt/video/7540251397405560084",
@@ -117,7 +117,7 @@
       "stored_views": 20300,
       "stored_likes": 1616,
       "live_views": null,
-      "live_likes": 1520,
+      "live_likes": 1519,
       "error": null,
       "views_diff_pct": null
     },
@@ -227,7 +227,7 @@
       "stored_views": 121000,
       "stored_likes": 6690,
       "live_views": 121000,
-      "live_likes": 6690,
+      "live_likes": 6691,
       "error": null,
       "views_diff_pct": 0.0
     },
@@ -237,7 +237,7 @@
       "stored_views": 121000,
       "stored_likes": 6690,
       "live_views": 121000,
-      "live_likes": 6690,
+      "live_likes": 6691,
       "error": null,
       "views_diff_pct": 0.0
     },
@@ -487,7 +487,7 @@
       "stored_views": 36600,
       "stored_likes": 1188,
       "live_views": 36600,
-      "live_likes": 1188,
+      "live_likes": 1187,
       "error": null,
       "views_diff_pct": 0.0
     },
@@ -777,9 +777,9 @@
       "platform": "tiktok",
       "url": "https://www.tiktok.com/@benkeysar",
       "stored_followers": 208500,
-      "live_followers": 208500,
+      "live_followers": 208600,
       "error": null,
-      "diff_pct": 0.0
+      "diff_pct": 0.047961630695443645
     },
     {
       "talent_name": "בן קיסר (Ben Keysar)",
@@ -803,10 +803,10 @@
       "talent_name": "מר שיבולת (שי בן בסט)",
       "platform": "tiktok",
       "url": "https://www.tiktok.com/@mrshibolet",
-      "stored_followers": 123400,
+      "stored_followers": 123300,
       "live_followers": 123300,
       "error": null,
-      "diff_pct": -0.08103727714748785
+      "diff_pct": 0.0
     },
     {
       "talent_name": "מר שיבולת (שי בן בסט)",
@@ -911,10 +911,10 @@
       "talent_name": "בלאקבירד (מוטי וקנין)",
       "platform": "tiktok",
       "url": "https://www.tiktok.com/@motiblackbeard",
-      "stored_followers": 96000,
+      "stored_followers": 96200,
       "live_followers": 96200,
       "error": null,
-      "diff_pct": 0.20833333333333334
+      "diff_pct": 0.0
     },
     {
       "talent_name": "בלאקבירד (מוטי וקנין)",
@@ -939,9 +939,9 @@
       "platform": "tiktok",
       "url": "https://www.tiktok.com/@hamartef",
       "stored_followers": 67100,
-      "live_followers": 67100,
+      "live_followers": 67300,
       "error": null,
-      "diff_pct": 0.0
+      "diff_pct": 0.29806259314456035
     },
     {
       "talent_name": "שלומי בן עטר (המרתף)",
@@ -965,10 +965,10 @@
       "talent_name": "בר אסטרי (Bar Astri)",
       "platform": "tiktok",
       "url": "https://www.tiktok.com/@barastri",
-      "stored_followers": 37100,
-      "live_followers": 37300,
+      "stored_followers": 37300,
+      "live_followers": 37500,
       "error": null,
-      "diff_pct": 0.5390835579514826
+      "diff_pct": 0.5361930294906166
     },
     {
       "talent_name": "בר אסטרי (Bar Astri)",
@@ -1046,10 +1046,10 @@
       "talent_name": "עומר ירון",
       "platform": "tiktok",
       "url": "https://www.tiktok.com/@omeryaron_",
-      "stored_followers": 55900,
-      "live_followers": 56000,
+      "stored_followers": 56000,
+      "live_followers": 56100,
       "error": null,
-      "diff_pct": 0.17889087656529518
+      "diff_pct": 0.17857142857142858
     },
     {
       "talent_name": "עומר ירון",
@@ -1073,10 +1073,10 @@
       "talent_name": "דניאל טימבלאסט (TeamBlast)",
       "platform": "tiktok",
       "url": "https://www.tiktok.com/@teamblast",
-      "stored_followers": 6410,
-      "live_followers": 6421,
+      "stored_followers": 6421,
+      "live_followers": 6425,
       "error": null,
-      "diff_pct": 0.17160686427457097
+      "diff_pct": 0.06229559258682448
     },
     {
       "talent_name": "דניאל טימבלאסט (TeamBlast)",
@@ -1118,10 +1118,10 @@
       "talent_name": "טום דוגמא (Tom Dugma)",
       "platform": "tiktok",
       "url": "https://www.tiktok.com/@tomdugma",
-      "stored_followers": 24200,
-      "live_followers": 24300,
+      "stored_followers": 24300,
+      "live_followers": 24400,
       "error": null,
-      "diff_pct": 0.4132231404958678
+      "diff_pct": 0.411522633744856
     },
     {
       "talent_name": "טום דוגמא (Tom Dugma)",
@@ -1137,9 +1137,9 @@
       "platform": "tiktok",
       "url": "https://www.tiktok.com/@tamar_dobrin",
       "stored_followers": 131800,
-      "live_followers": 131800,
+      "live_followers": 132200,
       "error": null,
-      "diff_pct": 0.0
+      "diff_pct": 0.30349013657056145
     },
     {
       "talent_name": "תמר דוברין (Tamar Dobrin)",
