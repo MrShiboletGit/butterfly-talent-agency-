@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T11:08:12.254484",
+  "generated_at": "2026-12-29T10:42:35.974781",
   "video_results": [
     {
       "url": "https://www.tiktok.com/@galcohenyt/video/7540251397405560084",
@@ -107,7 +107,7 @@
       "stored_views": 42900,
       "stored_likes": 1283,
       "live_views": 42900,
-      "live_likes": 1283,
+      "live_likes": 1284,
       "error": null,
       "views_diff_pct": 0.0
     },
@@ -225,9 +225,9 @@
       "url": "https://www.tiktok.com/@michalmatzov/video/7527310366653598984?_r=1&_t=ZS-8yYyPcptRRZ",
       "platform": "tiktok",
       "stored_views": 121100,
-      "stored_likes": 6691,
+      "stored_likes": 6693,
       "live_views": 121100,
-      "live_likes": 6693,
+      "live_likes": 6694,
       "error": null,
       "views_diff_pct": 0.0
     },
@@ -235,9 +235,9 @@
       "url": "https://www.tiktok.com/@michalmatzov/video/7527310366653598984?_r=1&_t=ZS-8yYyPcptRRZ",
       "platform": "tiktok",
       "stored_views": 121100,
-      "stored_likes": 6691,
+      "stored_likes": 6693,
       "live_views": 121100,
-      "live_likes": 6693,
+      "live_likes": 6694,
       "error": null,
       "views_diff_pct": 0.0
     },
@@ -286,10 +286,10 @@
       "platform": "tiktok",
       "stored_views": 1700000,
       "stored_likes": 5133,
-      "live_views": null,
-      "live_likes": null,
-      "error": "ERROR: [TikTok] 7522503929377082631: You do not have permission to view this post. Log into an account that has access. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies",
-      "views_diff_pct": null
+      "live_views": 1700000,
+      "live_likes": 5133,
+      "error": null,
+      "views_diff_pct": 0.0
     },
     {
       "url": "https://www.instagram.com/mrshibolet/reel/DLnDKVmtTZ3/?hl=en",
@@ -857,10 +857,10 @@
       "talent_name": "מיטל ריינבו קווין",
       "platform": "tiktok",
       "url": "https://www.tiktok.com/@rainbqueen",
-      "stored_followers": 43300,
+      "stored_followers": 43200,
       "live_followers": 43200,
       "error": null,
-      "diff_pct": -0.23094688221709006
+      "diff_pct": 0.0
     },
     {
       "talent_name": "מיטל ריינבו קווין",
@@ -885,9 +885,9 @@
       "platform": "tiktok",
       "url": "https://tiktok.com/@david_2bof",
       "stored_followers": 20300,
-      "live_followers": 20300,
+      "live_followers": 20200,
       "error": null,
-      "diff_pct": 0.0
+      "diff_pct": -0.49261083743842365
     },
     {
       "talent_name": "דוד ששון (2BOF)",
@@ -911,10 +911,10 @@
       "talent_name": "בלאקבירד (מוטי וקנין)",
       "platform": "tiktok",
       "url": "https://www.tiktok.com/@motiblackbeard",
-      "stored_followers": 96600,
-      "live_followers": 96700,
+      "stored_followers": 96700,
+      "live_followers": 96900,
       "error": null,
-      "diff_pct": 0.10351966873706005
+      "diff_pct": 0.2068252326783868
     },
     {
       "talent_name": "בלאקבירד (מוטי וקנין)",
@@ -939,9 +939,9 @@
       "platform": "tiktok",
       "url": "https://www.tiktok.com/@hamartef",
       "stored_followers": 67400,
-      "live_followers": 67400,
+      "live_followers": 67600,
       "error": null,
-      "diff_pct": 0.0
+      "diff_pct": 0.2967359050445104
     },
     {
       "talent_name": "שלומי בן עטר (המרתף)",
@@ -1046,10 +1046,10 @@
       "talent_name": "עומר ירון",
       "platform": "tiktok",
       "url": "https://www.tiktok.com/@omeryaron_",
-      "stored_followers": 56200,
-      "live_followers": 56700,
+      "stored_followers": 56700,
+      "live_followers": 56900,
       "error": null,
-      "diff_pct": 0.8896797153024912
+      "diff_pct": 0.3527336860670194
     },
     {
       "talent_name": "עומר ירון",
@@ -1073,10 +1073,10 @@
       "talent_name": "דניאל טימבלאסט (TeamBlast)",
       "platform": "tiktok",
       "url": "https://www.tiktok.com/@teamblast",
-      "stored_followers": 6593,
-      "live_followers": 6598,
+      "stored_followers": 6598,
+      "live_followers": 6612,
       "error": null,
-      "diff_pct": 0.07583801001061732
+      "diff_pct": 0.2121855107608366
     },
     {
       "talent_name": "דניאל טימבלאסט (TeamBlast)",
@@ -1118,10 +1118,10 @@
       "talent_name": "טום דוגמא (Tom Dugma)",
       "platform": "tiktok",
       "url": "https://www.tiktok.com/@tomdugma",
-      "stored_followers": 25100,
-      "live_followers": 25200,
+      "stored_followers": 25200,
+      "live_followers": 25400,
       "error": null,
-      "diff_pct": 0.398406374501992
+      "diff_pct": 0.7936507936507936
     },
     {
       "talent_name": "טום דוגמא (Tom Dugma)",
@@ -1136,10 +1136,10 @@
       "talent_name": "תמר דוברין (Tamar Dobrin)",
       "platform": "tiktok",
       "url": "https://www.tiktok.com/@tamar_dobrin",
-      "stored_followers": 132900,
-      "live_followers": 133000,
+      "stored_followers": 133000,
+      "live_followers": 133100,
       "error": null,
-      "diff_pct": 0.07524454477050413
+      "diff_pct": 0.07518796992481204
     },
     {
       "talent_name": "תמר דוברין (Tamar Dobrin)",
@@ -1218,9 +1218,9 @@
       "platform": "tiktok",
       "url": "https://www.tiktok.com/@roeefirewolf",
       "stored_followers": 63000,
-      "live_followers": 63000,
+      "live_followers": 62900,
       "error": null,
-      "diff_pct": 0.0
+      "diff_pct": -0.15873015873015872
     },
     {
       "talent_name": "רועי (Roee Firewolf)",
