@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T10:57:43.075735",
+  "generated_at": "2027-01-02T10:10:26.366235",
   "video_results": [
     {
       "url": "https://www.tiktok.com/@galcohenyt/video/7540251397405560084",
@@ -227,7 +227,7 @@
       "stored_views": 121200,
       "stored_likes": 6694,
       "live_views": 121200,
-      "live_likes": 6694,
+      "live_likes": 6695,
       "error": null,
       "views_diff_pct": 0.0
     },
@@ -237,7 +237,7 @@
       "stored_views": 121200,
       "stored_likes": 6694,
       "live_views": 121200,
-      "live_likes": 6694,
+      "live_likes": 6695,
       "error": null,
       "views_diff_pct": 0.0
     },
@@ -366,10 +366,10 @@
       "platform": "tiktok",
       "stored_views": 817200,
       "stored_likes": 5544,
-      "live_views": 817200,
-      "live_likes": 5544,
+      "live_views": 817300,
+      "live_likes": 5545,
       "error": null,
-      "views_diff_pct": 0.0
+      "views_diff_pct": 0.012236906510034264
     },
     {
       "url": "https://www.instagram.com/reel/DLnEq4MNt2n/?igsh=cjM4ZmNnOWxyOTJy",
@@ -634,12 +634,12 @@
     {
       "url": "https://www.tiktok.com/@michalmatzov/video/7559195096663772434?_r=1&_t=ZS-90PDjWjaGox",
       "platform": "tiktok",
-      "stored_views": 74500,
+      "stored_views": 74600,
       "stored_likes": 5808,
       "live_views": 74600,
       "live_likes": 5808,
       "error": null,
-      "views_diff_pct": 0.1342281879194631
+      "views_diff_pct": 0.0
     },
     {
       "url": "https://www.youtube.com/shorts/oGXhioFYkwY",
@@ -911,10 +911,10 @@
       "talent_name": "בלאקבירד (מוטי וקנין)",
       "platform": "tiktok",
       "url": "https://www.tiktok.com/@motiblackbeard",
-      "stored_followers": 97100,
-      "live_followers": 97200,
+      "stored_followers": 97200,
+      "live_followers": 97300,
       "error": null,
-      "diff_pct": 0.10298661174047373
+      "diff_pct": 0.102880658436214
     },
     {
       "talent_name": "בלאקבירד (מוטי וקנין)",
@@ -938,10 +938,10 @@
       "talent_name": "שלומי בן עטר (המרתף)",
       "platform": "tiktok",
       "url": "https://www.tiktok.com/@hamartef",
-      "stored_followers": 67800,
+      "stored_followers": 67900,
       "live_followers": 67900,
       "error": null,
-      "diff_pct": 0.14749262536873156
+      "diff_pct": 0.0
     },
     {
       "talent_name": "שלומי בן עטר (המרתף)",
@@ -1029,9 +1029,9 @@
       "platform": "tiktok",
       "url": "https://www.tiktok.com/@stingeril",
       "stored_followers": 20400,
-      "live_followers": 20400,
+      "live_followers": 20500,
       "error": null,
-      "diff_pct": 0.0
+      "diff_pct": 0.49019607843137253
     },
     {
       "talent_name": "עומר ירון",
@@ -1047,9 +1047,9 @@
       "platform": "tiktok",
       "url": "https://www.tiktok.com/@omeryaron_",
       "stored_followers": 57100,
-      "live_followers": 57100,
+      "live_followers": 57200,
       "error": null,
-      "diff_pct": 0.0
+      "diff_pct": 0.17513134851138354
     },
     {
       "talent_name": "עומר ירון",
@@ -1073,10 +1073,10 @@
       "talent_name": "דניאל טימבלאסט (TeamBlast)",
       "platform": "tiktok",
       "url": "https://www.tiktok.com/@teamblast",
-      "stored_followers": 6618,
-      "live_followers": 6620,
+      "stored_followers": 6620,
+      "live_followers": 6619,
       "error": null,
-      "diff_pct": 0.030220610456331218
+      "diff_pct": -0.015105740181268881
     },
     {
       "talent_name": "דניאל טימבלאסט (TeamBlast)",
@@ -1119,9 +1119,9 @@
       "platform": "tiktok",
       "url": "https://www.tiktok.com/@tomdugma",
       "stored_followers": 25600,
-      "live_followers": 25600,
+      "live_followers": 25700,
       "error": null,
-      "diff_pct": 0.0
+      "diff_pct": 0.390625
     },
     {
       "talent_name": "טום דוגמא (Tom Dugma)",
@@ -1136,10 +1136,10 @@
       "talent_name": "תמר דוברין (Tamar Dobrin)",
       "platform": "tiktok",
       "url": "https://www.tiktok.com/@tamar_dobrin",
-      "stored_followers": 133100,
+      "stored_followers": 133200,
       "live_followers": 133200,
       "error": null,
-      "diff_pct": 0.07513148009015778
+      "diff_pct": 0.0
     },
     {
       "talent_name": "תמר דוברין (Tamar Dobrin)",
@@ -1163,10 +1163,10 @@
       "talent_name": "מיכל מצוב",
       "platform": "tiktok",
       "url": "https://www.tiktok.com/@michalmatzov",
-      "stored_followers": 370000,
-      "live_followers": 370100,
+      "stored_followers": 370100,
+      "live_followers": 370200,
       "error": null,
-      "diff_pct": 0.02702702702702703
+      "diff_pct": 0.027019724398811132
     },
     {
       "talent_name": "מיכל מצוב",
@@ -1191,9 +1191,9 @@
       "platform": "tiktok",
       "url": "https://www.tiktok.com/@galcohenyt",
       "stored_followers": 89700,
-      "live_followers": 89700,
+      "live_followers": 89800,
       "error": null,
-      "diff_pct": 0.0
+      "diff_pct": 0.11148272017837235
     },
     {
       "talent_name": "גל כהן",
